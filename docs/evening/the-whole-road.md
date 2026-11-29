@@ -171,8 +171,8 @@ Christmas one chosen practice a week.\
 *Picks up:* being known (Evenings 3–5), now with God: honesty about faith
 itself. The testing from Evening 7 returns.
 
-**Evening 9 — [Heart Bible Study](session-11a-heart-bible-study.md)** · *January*\
-Welcome home after Christmas. This is PROAPT in its group form: the room hears God
+**Evening 9 — [Heart Bible Study](session-11a-heart-bible-study.md)** · *Tuesday 12 January*\
+Welcome home after Christmas, six weeks apart, the longest break yet. This is PROAPT in its group form: the room hears God
 together in one passage (1 Samuel 3), and a teen leads the room's hearing.\
 *Goes home:* daily PROAPT, and in week two one Heart Bible Study at your
 own family table, a teen leading.\
@@ -181,7 +181,7 @@ the family's. Trust begins to be owned: teens lead the room and the table.
 
 ### Third movement — Mission and Rhythm (Evenings 10–19)
 
-**Evening 10 — [Spiritual Styles](evening-10-spiritual-styles.md)**\
+**Evening 10 — [Spiritual Styles](evening-10-spiritual-styles.md)** · *Tuesday 26 January*\
 The ways different people meet God (Christian Schwarz, *The 3 Colors of
 Your Spirituality*). The inventory is taken ahead; tonight we talk through
 our native styles, the styles we find hardest, and their dangers. It also

@@ -24,9 +24,10 @@ hearing him in scripture, meeting him in the garden, and now bringing him
 our honest doubts. Heart Bible Study, in January, closes the movement.
 
 **The Christmas break ahead.** Tonight is the one evening in December. The
-Christmas break follows; in January, Evening 9, *Heart Bible Study*, welcomes everyone home, and Evening 10, *Spiritual Styles*, follows it. So
+Christmas break follows, six weeks, the longest yet: Evening 9, *Heart Bible Study*, welcomes everyone home on Tuesday 12 January, and Evening 10, *Spiritual Styles*, follows on Tuesday 26 January. So
 tonight closes with a send-off, as Evening 7 did: two weeks as always,
-then, each week of the break, one practice of your own choosing.
+then, each week of the break, one practice of your own choosing, with a
+second check-in with your partner before Christmas.
 
 **Bring.** Your notebook or journal, and your two sentences from the
 Evening 7 take-home.
@@ -68,7 +69,7 @@ Everything for this evening, current as of the last update. Download, open, prin
 | 7:17–7:39 | Any Doubts?, modeled: John walks each parent through it, one at a time, with the verse each chose ahead (the verse note, above), about seven minutes each; after each, about four minutes for the room to talk over the process, not the doubt. | John, as content presenter; container holder watching the room |
 | 7:39–7:52 | The parents lead John through it, the same way: about seven minutes, then four to talk it over. If this pass runs, the silent place moves to another evening, chosen at the debrief; if it does not, the silent place takes this block: settle; remember a time or place where God seemed silent; bring in the time you heard (remembered at the Garden evening); invite Jesus in, with permission to do or say anything he wishes, then about three minutes of silence; write (is something blocking? what might be the downside of a deeper connection?); share, optional. | Content presenter reads; container holder watching the room |
 | 7:52–7:56 | Merge: one word about the practices, not the doubt. Received without comment. | Container holder |
-| 7:56–8:02 | Take-home and the Christmas send-off, handed out on paper and walked: the doubts inventory in week one, the check-in, two journal questions in week two; then each week of the break a practice of your own choosing from the list, now with *Any Doubts?* on it; the returning rule; who to reach. | Content presenter |
+| 7:56–8:02 | Take-home and the Christmas send-off, handed out on paper and walked: six weeks, back on 12 January; the doubts inventory in week one, the two check-ins (end of week one, end of week three), two journal questions in week two; then each week of the break a practice of your own choosing from the list, now with *Any Doubts?* on it; the returning rule; who to reach. | Content presenter |
 | 8:02–8:12 | Leader Feedback Round, in full: the leaders' own answers, then the room's, every parent answering, each adding only what hasn't been said. | Both leaders |
 | 8:12–8:18 | Closing container; the Christmas break named; a minute of stillness: Philippians 1:6, and one question to carry into the break, not answered aloud; blessings; the Aaronic blessing. | Container holder |
 | 8:18–8:30 | Buffer, for a practice that runs deep. | |
@@ -119,30 +120,38 @@ but it is a conversation with an adult, tonight or this week.
 *Printed sheets are handed out in the room, with the Practices So Far card
 (now with Any Doubts? on it); this is the same content.*
 
+**Six weeks, our longest break yet:** Heart Bible Study on Tuesday 12
+January, then Spiritual Styles on the 26th.
+
 **The standing practice — every day, as you can.** Morning, five minutes:
 "Lord, what are you up to today, and what do you want me to notice?"
-Evening, one journal line: "What did I notice today?"
+Evening, one journal line: "What did I notice today?" One box a day, for
+six weeks.
 
-**1. Week one — the Personal Doubts Inventory.** Twenty minutes, once: list
+**1. Week one (2–8 December) — the Personal Doubts Inventory.** Twenty minutes, once: list
 five to ten scriptures you say you believe; rate your trust in each, one to
 five; for the lowest two or three, write the specific doubt and sit with
 it. No shame; just data. The list stays with you.
 
-**2. The end-of-week-one check-in.** Tell your named partner how it's
-going. You are not grading each other; you are expecting each other.
+**2. Two check-ins with your partner.** At the end of week one, tell your
+named partner how it's going. You are not grading each other; you are
+expecting each other. Then once more at the end of week three, before
+Christmas, because this break is the longest yet. The sheet also has a line
+for who to reach over the break, named aloud at the send-off.
 
-**3. Week two — two journal questions.** Is there something I heard and did
+**3. Week two (9–15 December) — two journal questions.** Is there something I heard and did
 not obey? What is at risk for me to hear? Not sure something was God? Test
 it with the How Did You Know? card, in company.
 
 **4. The rest of the break — your choice.** Each week, choose one practice
 from [the practices so far](session-09-10-the-garden-of-your-heart.md#the-practices-so-far-choose-from-these),
 whichever you would really like to do. *Any Doubts?* is on the list now:
-with a partner, Name, Exaggerate, Sit, Re-read. Write down which, and why.
-If it slips, begin again the next day. No starting over, and no counting
-streaks.
+with a partner, Name, Exaggerate, Sit, Re-read. Write down which, and why,
+for each of weeks three to six (16 December to 12 January). Christmas and
+New Year will interrupt it; that is expected. If it slips, begin again the
+next day. No starting over, and no counting streaks.
 
-**5. Two sentences of preparation.** Before *Spiritual Styles* (Evening 10), in your journal:
+**5. Two sentences of preparation.** Before *Spiritual Styles* (Evening 10, Tuesday 26 January), in your journal:
 "One thing I heard that I will act on is ____." And: "The practice I most
 wanted to keep was ____, because ____."
 
@@ -228,8 +237,10 @@ is what the evening form changes.
 - **The silent place is not a verdict.** If nothing comes, that is honest.
   Sharing is optional; say so twice. If the parents' pass takes its time,
   do not squeeze it into the buffer; it moves to another evening.
-- **Name the Christmas break plainly** in the send-off: how long it is, and
-  that *Spiritual Styles* (Evening 10) in January asks which practices were
+- **Name the Christmas break plainly** in the send-off: six weeks, the
+  longest yet, back on Tuesday 12 January; a second partner check-in at the
+  end of week three, before Christmas; who to reach; and
+  that *Spiritual Styles* (Evening 10, 26 January) asks which practices were
   chosen and how it went. Walk the list once, aloud; the choices are made
   at home, freely.
 - **Holidays are hard in some houses.** Watch the return round and the

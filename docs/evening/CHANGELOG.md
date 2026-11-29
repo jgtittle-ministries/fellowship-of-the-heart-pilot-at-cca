@@ -76,6 +76,27 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.84 — November 29, 2026 — six weeks to January
+
+John's word (29 November). The evenings restart on the second and fourth
+Tuesdays of January: Evening 9, *Heart Bible Study*, on Tuesday 12 January,
+and Evening 10, *Spiritual Styles*, on Tuesday 26 January. The Christmas
+break after Evening 8 (1 December) is six weeks, the longest yet.
+
+- **Evening 8 take-home:** a sixth week on the grid and in the weeks of
+  your choice; the dates on every week; a second check-in with your
+  partner at the end of week three, before Christmas; a line for who to
+  reach over the break; "Christmas and New Year will interrupt it; that is
+  expected." Still one page.
+- **Evening 8 deck:** the two take-home slides show the new sheet; the
+  homework slide names both check-ins and the end of the break; the
+  closing divider reads "Tuesday 12 January"; the notes give the dates.
+  Leader notes rebuilt.
+- **Evening 8 run sheet and page:** the dates, the two check-ins and who to
+  reach, in the send-off.
+- **Dates:** The Whole Road, the evenings page, Design Status, and the
+  Evening 9 and 10 pages.
+
 ## v2.83 — November 25, 2026 — the living record behind the article
 
 John's word (25 November). The article about the design is now a design

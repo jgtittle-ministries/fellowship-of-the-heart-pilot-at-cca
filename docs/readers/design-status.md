@@ -16,7 +16,7 @@ Three rules govern what appears here. Nothing names a participant or describes a
 
 - **Planned:** twenty-three evenings in four movements ([The Whole Road](../evening/the-whole-road.md)), about every two weeks, monthly in the summer, running into the fall of 2027.
 - **Walked:** seven. Evenings 1 to 3 in August, with the founding group; then Evening 4 on 15 September, Evening 5 on 7 October (closing the first movement), Evening 6 on 26 October and Evening 7 on 10 November.
-- **Next:** Evening 8 on 1 December, after the Thanksgiving break; then the Christmas break, and Evening 9 in January.
+- **Next:** Evening 8 on 1 December, after the Thanksgiving break; then the Christmas break, six weeks and the longest yet, and Evening 9 on 12 January, with Evening 10 on 26 January.
 - **Guests:** two at Evening 5 and two at Evening 7. Guests are not part of the pilot: they sign nothing, and none is named in any record. What they say comes back through the person who invited them ([Newcomers, drop-ins, and guests](../evening/handbook.md)).
 
 ## Table 1, as it stands

@@ -16,7 +16,8 @@ hear God's voice with an older man beside him: "Speak, for your servant
 hears" (1 Samuel 3:10).
 
 **Where we are on the map.** This is the first evening back after the
-Christmas break, and the last evening of the second movement, *Connect
+Christmas break, on Tuesday 12 January, after six weeks apart, the longest
+break yet; and it is the last evening of the second movement, *Connect
 with God*. Nothing in it is new. Its steps are PROAPT's steps (Evening 6),
 and its optional close is the short form of *Any Doubts?* (Evening 8). So
 the first night back asks only for practices the room already knows, put

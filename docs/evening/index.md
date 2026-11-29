@@ -37,7 +37,8 @@ followed it.
 **Next evening:** no evening over Thanksgiving. [Evening 8 — Any Doubts?](session-11-any-doubts.md),
 on **Tuesday, December 1**, is the one evening in December.
 
-**After that,** a Christmas break. In January,
+**After that,** a Christmas break of six weeks, the longest yet. On
+**Tuesday, January 12**,
 [Evening 9 — Heart Bible Study](session-11a-heart-bible-study.md) welcomes
 everyone home and closes *Connect with God*; then Evening 10,
 [Spiritual Styles](evening-10-spiritual-styles.md), Evening 11,
@@ -120,8 +121,8 @@ cards, always the current versions. Start there.
 | 6 — [Hearing God in Scripture](session-07-08-hearing-god-in-scripture.md), PROAPT I & II in one evening | Mon Oct 26 (moved from Tue Oct 13) | Walked: opened the second movement |
 | 7 — [The Garden of Your Heart](session-09-10-the-garden-of-your-heart.md), Garden I & II in one evening | Tue Nov 10 | Walked |
 | 8 — [Any Doubts?](session-11-any-doubts.md) | Tue Dec 1 | **Next** |
-| 9 — [Heart Bible Study](session-11a-heart-bible-study.md) | January, the first evening after the Christmas break | Ahead: added 5 November |
-| 10 — [Spiritual Styles](evening-10-spiritual-styles.md) | January | Ahead: added 22 November, in The Return's place |
+| 9 — [Heart Bible Study](session-11a-heart-bible-study.md) | Tue Jan 12, the first evening after the Christmas break | Ahead: added 5 November |
+| 10 — [Spiritual Styles](evening-10-spiritual-styles.md) | Tue Jan 26 | Ahead: added 22 November, in The Return's place |
 | 11 — [Leading the Room](leading-the-room.md), a facilitation evening | | Ahead: numbered 22 November |
 | 12 — [Any Doubts? — The Teens Lead](evening-12-any-doubts-the-teens-lead.md) | | Ahead: added 22 November |
 | 13 — [Doing the Word](session-12a-doing-the-word.md) | | Ahead |

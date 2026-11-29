@@ -4,7 +4,7 @@ title: "Evening 10 — Spiritual Styles"
 
 # Evening 10 — Spiritual Styles
 
-*FotH Evening · Third movement, Mission and Rhythm · January 2027, two weeks after Heart Bible Study · Anchor: 1 Corinthians 12:4–6*
+*FotH Evening · Third movement, Mission and Rhythm · Tuesday 26 January 2027, two weeks after Heart Bible Study · Anchor: 1 Corinthians 12:4–6*
 
 > **This evening's full page is written before it is walked.** Until then, this page says what the evening does. The school series has no session for it.
 
