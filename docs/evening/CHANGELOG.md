@@ -76,6 +76,23 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.85 — November 29, 2026 — the preparation goes home with Evening 9
+
+John's word (29 November). The Evening 8 take-home no longer asks for two
+sentences of preparation before *Spiritual Styles*: Evening 9's take-home,
+handed out on 12 January, already asks for them, two weeks ahead rather
+than eight, and the weekly "why this one" lines already give everyone a
+written record for the return questions.
+
+- **Evening 8 take-home:** section 5 cut; four parts now; the usual margins
+  and spacing back, still one page.
+- **Evening 8 deck:** both take-home slides re-shot; "the Five Parts"
+  becomes "the Four Parts"; notes and leader notes to match.
+- **Evening 8 run sheet and page:** the preparation points to Evening 9's
+  sheet.
+- **Design Status:** C2 and C5 are read after Christmas at Evening 10
+  (26 January), where the return questions are now asked, not Evening 9.
+
 ## v2.84 — November 29, 2026 — six weeks to January
 
 John's word (29 November). The evenings restart on the second and fourth

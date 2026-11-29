@@ -151,9 +151,8 @@ for each of weeks three to six (16 December to 12 January). Christmas and
 New Year will interrupt it; that is expected. If it slips, begin again the
 next day. No starting over, and no counting streaks.
 
-**5. Two sentences of preparation.** Before *Spiritual Styles* (Evening 10, Tuesday 26 January), in your journal:
-"One thing I heard that I will act on is ____." And: "The practice I most
-wanted to keep was ____, because ____."
+The preparation for *Spiritual Styles* (Evening 10, Tuesday 26 January)
+goes home with Evening 9's take-home, two weeks ahead rather than eight.
 
 *A missed day is never a failure — it is an invitation to return.*
 
