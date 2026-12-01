@@ -10,7 +10,7 @@ This page carries forward what the article "If a Teenager Can Use It…" describ
 
 Three rules govern what appears here. Nothing names a participant or describes any one person; the room is one family, so even a pattern is written for the room as a whole. Nothing here is a result: these are observations, read in practices and the room, never in a person. And when a count or question changes, the new one starts over and is never compared with the old ([How the evenings are watched](../evening/handbook.md)).
 
-**Last updated:** 25 November 2026, after the Evening 7 debrief and the parents' meeting of 22 November.
+**Last updated:** 25 November 2026, after the Evening 7 debrief and the parents' meeting of 22 November; on 1 December, the handover test added to C1.
 
 ## Where the series stands
 
@@ -25,7 +25,7 @@ The conjectures are the article's, two of them shortened. The right-hand columns
 
 | Conjecture | What has been seen so far | Read next |
 |---|---|---|
-| **C1.** An organized approach of practices helps progressive internalization: it moves people from milk to solid food to teaching others, in a way that sticks. | Too early to say. The levels are read across the series, never spoken to anyone. | At the midpoint of the series, then at the end, and at the seasonal check-ins the year after. |
+| **C1.** An organized approach of practices helps progressive internalization: it moves people from milk to solid food to teaching others, in a way that sticks. | Too early to say. The levels are read across the series, never spoken to anyone. | At the midpoint of the series, then at the end, and at the seasonal check-ins the year after. Also when the first teen leads hand the evenings on to the next: whether the evenings carry on then is the plainest sign that they have become routine. |
 | **C1a.** A few factors are critical in shaping and adapting it: the Four Connects first, trust in the room, parents going first, the rhythm, each evening whole, and the heart work that fits the group now. | The two guests at Evening 5 left saying they had much to think about, and later mentioned recognizing the value in what the evening was about. At Evening 7, two guests chose check-in partners among the teens who had walked the practices and could explain what the guests had missed. The parents set the date of each evening themselves, and families with full weeks keep making room for it, where the after-school club drew no one; that sign cannot separate the practices from the dinner and the company. | Whether guests come back. |
 | **C2.** A person who starts hearing and obeying God sees results that make them hungry for more of him, his word and his life. | Not yet read. | The return round at Evening 8 (after Thanksgiving) and Evening 10 (26 January, after Christmas). |
 | **C3.** A practice a teenager can grab and use, adults can use too; adult material does not necessarily simplify down. | Parents walk in the room the practices the teens lead. Whether they keep them at home is read through the dinner question, from Evening 8. | From Evening 8, at every dinner. |

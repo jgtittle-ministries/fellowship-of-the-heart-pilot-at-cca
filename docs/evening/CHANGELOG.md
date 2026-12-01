@@ -76,6 +76,16 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.87 — December 1, 2026 — the handover test
+
+John's word (1 December). Design Status now watches one more sign for C1,
+that the practices stick: when the first teen leads hand the evenings on to
+the next, do the evenings carry on? A practice has become routine when it
+outlasts the people who started it. A teen-led design has that test built
+in, because leads grow up and move on.
+
+- **Design Status, Table 1, C1:** the handover added to "Read next."
+
 ## v2.86 — December 1, 2026 — "keep it for later"
 
 John's own edit to the Evening 8 deck, the day of the evening. On slide 6
