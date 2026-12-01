@@ -76,6 +76,14 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.86 — December 1, 2026 — "keep it for later"
+
+John's own edit to the Evening 8 deck, the day of the evening. On slide 6
+(The Return), "One thing I'm not sure was God" is now kept "for later",
+not "for your pair tonight". The run sheet and leader notes already say it
+stays in the journal tonight, to be tested later with someone you trust;
+the slide now matches them.
+
 ## v2.85 — November 29, 2026 — the preparation goes home with Evening 9
 
 John's word (29 November). The Evening 8 take-home no longer asks for two
