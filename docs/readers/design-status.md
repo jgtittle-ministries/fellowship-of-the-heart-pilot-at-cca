@@ -10,7 +10,7 @@ This page carries forward what the article "If a Teenager Can Use It…" describ
 
 Three rules govern what appears here. Nothing names a participant or describes any one person; the room is one family, so even a pattern is written for the room as a whole. Nothing here is a result: these are observations, read in practices and the room, never in a person. And when a count or question changes, the new one starts over and is never compared with the old ([How the evenings are watched](../evening/handbook.md)).
 
-**Last updated:** 25 November 2026, after the Evening 7 debrief and the parents' meeting of 22 November; on 1 December, the handover test added to C1.
+**Last updated:** 25 November 2026, after the Evening 7 debrief and the parents' meeting of 22 November; on 1 December, the handover test added to C1 and the change tally read against the core.
 
 ## Where the series stands
 
@@ -52,6 +52,8 @@ Every change to the evenings is logged with its date and its reason in the [Even
 | 12–16 November, no evening | 0 | 5 |
 | 17–23 November, the parents' meeting | 10 | 2 |
 | **Total** | **51** | **37** |
+
+Since 1 December each change is also read against the design's core, and by how far it reaches ([What Lasts, and at What Level](what-lasts.md)). Read that way, the same eighty-eight changes show 86 that kept the core, one that changed it on purpose (the room may pass, as a person may) and one still unclear. Forty-nine reached the whole series and thirty-nine one evening; none was made for one pair or person.
 
 Most of John's thirty-seven went to evenings not yet walked, which no room can yet speak to. That is why the split is not yet support for C7: the test is read at the end of the series, on evenings already walked through. As the parents and teens take a growing part in choosing, shaping and sequencing what follows, the room's share is expected to grow.
 

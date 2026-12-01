@@ -76,6 +76,25 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.88 — December 1, 2026 — What Lasts, and at What Level
+
+John's word (1 December). The article keeps a short paragraph on lasting
+and points here for the rest. A new page for readers sets out where the
+design sits in research on how new practices spread and last, and what the
+record can and cannot say about lasting in a room, a church and a
+denomination. The change log now also notes, for each change, whether it
+kept faith with the design's core and how far it reached.
+
+- **What Lasts, and at What Level** (new page, with the short address
+  /readers/what-lasts/): Rogers' stages; a definition of sustaining that
+  counts adapting as part of lasting; the core that holds and the
+  periphery that adapts; practices whose benefit comes late; a table by
+  level; the handover test; the gap in the literature; sources.
+- **For Readers:** the new page listed under Method under Pastoral Limits.
+- **Design Status, the change tally:** the eighty-eight changes read
+  against the core (86 kept it, one changed it on purpose, one unclear)
+  and by reach (49 series, 39 one evening, none for one pair or person).
+
 ## v2.87 — December 1, 2026 — the handover test
 
 John's word (1 December). Design Status now watches one more sign for C1,

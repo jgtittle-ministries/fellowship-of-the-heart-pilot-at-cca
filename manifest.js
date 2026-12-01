@@ -50,6 +50,10 @@ window.SERIES = [
       {
         "path": "docs/readers/design-status.md",
         "title": "Design Status"
+      },
+      {
+        "path": "docs/readers/what-lasts.md",
+        "title": "What Lasts, and at What Level"
       }
     ]
   },
@@ -1023,7 +1027,15 @@ window.PATH_TO_INFO = {
     "seriesName": "For Readers",
     "title": "Design Status",
     "indexPath": "docs/readers/index.md",
-    "prev": "docs/readers/index.md"
+    "prev": "docs/readers/index.md",
+    "next": "docs/readers/what-lasts.md"
+  },
+  "docs/readers/what-lasts.md": {
+    "seriesId": "readers",
+    "seriesName": "For Readers",
+    "title": "What Lasts, and at What Level",
+    "indexPath": "docs/readers/index.md",
+    "prev": "docs/readers/design-status.md"
   },
   "docs/evening/index.md": {
     "seriesId": "evening",

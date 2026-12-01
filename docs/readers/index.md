@@ -30,7 +30,7 @@ Each release is a fixed copy of the whole site and its change logs. Comparing th
 | **How We Got Here** | [How Fellowship of the Heart Got Here, 2024–2026](../how-we-got-here.md), the dated history. |
 | **The Shape of the Curriculum** | [The Whole Road](../evening/the-whole-road.md), every evening and how each builds on the ones before; [The Evening Handbook](../evening/handbook.md), the shape of an evening, the two roles, the planning lab; the safety, confidentiality and crisis protocols in Section 6 of the [Getting Started handbook](../getting-started/handbook.md), and the evening's own [referral list](../evening/handbook.md); [Companions and Coverings](../shared/companions-and-coverings.md). |
 | **What the Design Has Settled** | [How the evenings are watched](../evening/handbook.md), in the Evening Handbook: the six criteria, every question asked, and how the answers are handled; [Watching Trust Grow](../shared/watching-trust-grow.md), the field guide to held, known and owned; [the Measurement Covenant](../shared/measurement-covenant.md); [Design Status](design-status.md), for the observations to date, the change tally and the dated decisions. |
-| **Method under Pastoral Limits** | The [Evening change log](../evening/CHANGELOG.md), every change with its date and reason; the public repositories at [github.com/jgtittle-ministries](https://github.com/jgtittle-ministries); the archived releases above. |
+| **Method under Pastoral Limits** | The [Evening change log](../evening/CHANGELOG.md), every change with its date and reason; the public repositories at [github.com/jgtittle-ministries](https://github.com/jgtittle-ministries); the archived releases above; [What Lasts, and at What Level](what-lasts.md), where the design sits in research on how practices spread and last, and what the record can say about lasting in a room, a church and a denomination. |
 | **Run Your Own** | [Start Here](../start-here.md); the downloads on each page; the license below. To share back what you changed and why, use the contact on the [front page](../index.md). |
 
 ## How the article was checked
@@ -51,4 +51,4 @@ Tittle, John G. *Fellowship of the Heart: A Curriculum for Formation in Hearing 
 
 ---
 
-*Last updated: 27 November 2026.*
+*Last updated: 1 December 2026.*
