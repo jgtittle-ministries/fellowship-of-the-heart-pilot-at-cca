@@ -10,7 +10,8 @@ parent through it, one at a time, in front of the room, and the room talks
 over the process after each. Then the parents lead John through it. The
 teens watch, help talk it over, and lead it themselves in the new year, at
 Evening 12. If there is time, we go to the silent place: a time when God seemed
-silent, with the time we did hear him brought in.
+silent, with the time we did hear him brought in. *(On the night there was
+not: the silent place moved to the dinner at Evening 9.)*
 
 **First, the return.** This is our first evening after three weeks apart, across Thanksgiving.
 Before anything new, we come back together and read the gap honestly:
@@ -53,7 +54,7 @@ Everything for this evening, current as of the last update. Download, open, prin
 - [Run sheet (Word)](materials/evening-08-run-sheet.docx) — the clock: each block, its time, and who leads it.
 - [Leader notes (Word)](materials/evening-08-leader-notes.docx) — what to say and watch for, slide by slide.
 - [Reading card (Word)](materials/evening-08-reading-card.docx) — the senior reader's script, with the pauses.
-- [Guide card (Word)](materials/evening-08-guide-card.docx) — for the parents who guide John through Any Doubts? in the third walk-through.
+- [Guide card (Word)](materials/evening-08-guide-card.docx) — for anyone who guides Any Doubts?: the eight steps, leading as listening, and the place to stop.
 
 
 ## The evening
@@ -64,10 +65,10 @@ Everything for this evening, current as of the last update. Download, open, prin
 | 7:00–7:05 | Welcome and centering; blessing; the map. Rebuild the container slowly, on purpose: it has been three weeks. | Container holder |
 | 7:05–7:09 | The return, one word each: what your chosen practice did in you. Received with a nod. "One thing I'm not sure was God" stays in your journal tonight, to be tested later with someone you trust. | Container holder |
 | 7:09–7:12 | Mark 9:14–29, read in full: the father names belief and unbelief at once, and Jesus heals the boy. | Content presenter |
-| 7:12–7:16 | The practice taught: Name, Exaggerate, Sit, Re-read. Two kinds of doubt: what God has said (the four steps), and whether I heard him (the How Did You Know? checks). No separate demo: the walk-throughs that follow are the demonstration. | Content presenter |
+| 7:12–7:16 | The practice taught. First what doubt is: two opinions, an emotional knot that soaks up our hearing and obeying (1 Kings 18:21), said more than once. Then the four words with the eight steps under them; leading as listening to the Spirit; the place to stop. Two kinds of doubt: what God has said (this practice), and whether I heard him (the How Did You Know? checks). No separate demo: the walk-throughs that follow are the demonstration. | Content presenter |
 | 7:16–7:17 | Bridge to the walk-throughs: the parents go first, as arranged; the teens watch and help talk it over. | Content presenter |
 | 7:17–7:39 | Any Doubts?, modeled: John walks each parent through it, one at a time, with the verse each chose ahead (the verse note, above), about seven minutes each; after each, about four minutes for the room to talk over the process, not the doubt. | John, as content presenter; container holder watching the room |
-| 7:39–7:52 | The parents lead John through it, the same way: about seven minutes, then four to talk it over. If this pass runs, the silent place moves to another evening, chosen at the debrief; if it does not, the silent place takes this block: settle; remember a time or place where God seemed silent; bring in the time you heard (remembered at the Garden evening); invite Jesus in, with permission to do or say anything he wishes, then about three minutes of silence; write (is something blocking? what might be the downside of a deeper connection?); share, optional. | Content presenter reads; container holder watching the room |
+| 7:39–7:52 | The parents lead John through it, the same way: about seven minutes, then four to talk it over. If this pass runs, the silent place moves to another evening, chosen at the debrief; if it does not, the silent place takes this block: settle; remember a time or place where God seemed silent; bring in the time you heard (remembered at the Garden evening); invite Jesus in, with permission to do or say anything he wishes, then about three minutes of silence; write (is something blocking? what might be the downside of a deeper connection?); share, optional. *On 1 December the parents' pass ran, and the silent place moved to Evening 9's dinner.* | Content presenter reads; container holder watching the room |
 | 7:52–7:56 | Merge: one word about the practices, not the doubt. Received without comment. | Container holder |
 | 7:56–8:02 | Take-home and the Christmas send-off, handed out on paper and walked: six weeks, back on 12 January; the doubts inventory in week one, the two check-ins (end of week one, end of week three), two journal questions in week two; then each week of the break a practice of your own choosing from the list, now with *Any Doubts?* on it; the returning rule; who to reach. | Content presenter |
 | 8:02–8:12 | Leader Feedback Round, in full: the leaders' own answers, then the room's, every parent answering, each adding only what hasn't been said. | Both leaders |
@@ -106,14 +107,60 @@ Nobody owes anyone an explanation for the gap. If the gap was hard in ways
 that have nothing to do with practices, that is not a circle conversation,
 but it is a conversation with an adult, tonight or this week.
 
-## Any Doubts? — the four steps
+## Any Doubts? — the practice
 
-| Step | What you do |
-|---|---|
-| **Name** | Your partner reads a scripture you chose, one you say you believe. Notice the flicker: "Yes, but…" Name that doubt specifically. "I doubt he hears my prayers about my brother," not "I doubt God." |
-| **Exaggerate** | Make the doubt bigger; say it stronger. You are not endorsing it; you are bringing it out where the Spirit can meet it. |
-| **Sit** | What does it feel like? Sad, tired, resigned? Sit with it for ten or fifteen seconds. Don't analyze, fix or spiritualize it. |
-| **Re-read** | Your partner reads the scripture again, slowly. Notice what is different. The doubt may not resolve tonight; that is fine. |
+*Rebuilt 2 December 2026, after the Evening 8 debrief: the four words the room knows, with the eight steps of the full practice under them ([IJH Volume 5, A29](https://intentionaljourneyoftheheart.org/reader.html#docs%2Fvolume-5-references%2Fa29-any-doubts-process.md)), and what was learned leading it on 1 December. This is the form the teens lead at Evening 12.*
+
+**What doubt is.** In scripture, doubt is mostly being double-minded:
+holding two opinions at once (James 1:6–8). Elijah asked Israel, "How long
+will you go limping between two different opinions?" (1 Kings 18:21), just before
+the contest on Carmel. A doubt is an emotional knot. It ties up the energy
+we spend limping between two opinions, and that energy soaks up our
+capacity to hear and obey God. So we go straight at the knot. Say this
+more than once.
+
+**Leading it is your practice too.** The guide listens twice: to the
+person, and to the Holy Spirit. The steps are the frame. Within them, ask
+the questions he prompts and do what he shows you: when to go round again,
+when to slow down, when to stop. Only the fixed words stay fixed: the truth
+said by name, and "Any doubts?"
+
+| Word | Step | The guide |
+|---|---|---|
+| **Name** | 1. Say the truth | "[Name], hear this: '[the verse].'" Read from a Bible, slowly, to them. |
+| | 2. Any doubts? | "Any doubts?" Wait. If "no" comes quickly, once: "Are you sure?" |
+| | 3. What's the doubt? | "What's the doubt? Say it in one plain sentence." Specific: "I doubt he hears me about my brother," not "I doubt God." |
+| **Exaggerate** | 4. Make it bigger | "Make that doubt bigger. Say it stronger." Not agreeing with it: bringing it into the light, where the Spirit can meet it. |
+| **Sit** | 5. What does it feel like? | "What do you feel with that doubt?" Then, as the Spirit leads, make the knot visible: "Where is it in your body? How big is it? Does it have a color? A sound? A weight?" |
+| | 6. Let the feeling grow | "Let that feeling get bigger. Stay with it." Wait in silence. Don't fill it, fix it or explain it. |
+| **Re-read** | 7. Say the truth again | "[Name], hear this: '[the verse].'" The same words, slowly. Notice what has shifted. |
+| | 8. Any doubts now? | If some doubt remains, or a new one surfaces, go round again from step 3. If "no more doubts," close. Never press for it; take the answer as given. |
+
+**The close.** "Thank you." Then the guide closes by name, warmly: "I'm
+[name], your brother" (or sister), and a short prayer. The roles end, and
+you are family again.
+
+**Stop when you hear an accusing voice.** An honest doubt is about what
+God said: "I doubt he hears me about my brother." It can be brought to
+him. An accusing voice is about the person, and it condemns: "Who do you
+think you are?" "This isn't for you." "You'll never change." It sounds like
+a verdict, not a question, and it leaves someone smaller and ashamed. When
+you hear it, stop. Don't make it bigger, and don't argue with it. Say the
+truth over them instead: "There is therefore now no condemnation for those
+who are in Christ Jesus" (Romans 8:1). Pray briefly, end there, and tell
+John afterward.
+
+**The other guard rails.** Pass anytime, for the one bringing the doubt
+and for the guide. If the feeling becomes too much, run the Settle
+Protocol. It may not resolve tonight; that is fine. Don't fix, argue or
+teach. This is not therapy: anything bigger than the practice, a crisis of
+faith or a wound underneath, is blessed and followed up by an adult within
+the week.
+
+**If a guest asks to go through it.** Welcome it. An adult the guest
+trusts guides, never a teen. Pass anytime and the Settle
+Protocol hold, and the follow-up goes through the person who invited
+them, within the week.
 
 ## The take-home (across Christmas)
 
@@ -128,10 +175,25 @@ January, then Spiritual Styles on the 26th.
 Evening, one journal line: "What did I notice today?" One box a day, for
 six weeks.
 
-**1. Week one (2–8 December) — the Personal Doubts Inventory.** Twenty minutes, once: list
-five to ten scriptures you say you believe; rate your trust in each, one to
-five; for the lowest two or three, write the specific doubt and sit with
-it. No shame; just data. The list stays with you.
+**1. Week one (2–8 December) — the Personal Doubts Inventory.** Take
+twenty minutes and see what shows up. The goal: find two or three doubts
+that matter most to you, the ones that may be getting in the way of
+hearing and obeying God.
+
+- Jot down five to ten scriptures you say you believe. A quick list; no
+  need to think hard.
+- Next to each, a number from 1 (I don't really trust this) to 5 (I trust
+  it fully).
+- Take the two or three lowest. For each, write the doubt in one plain
+  sentence: "I doubt he ___."
+- Sit with each for a minute. What does it feel like? Where is it?
+- If it needs more than twenty minutes, take more. If twenty is all you
+  have, that's enough. The list is yours; no one sees it.
+
+*Optional:* if one of those doubts carries real weight for you, ask
+someone to walk you through Any Doubts? one to one, with a parent there.
+Go gently; anyone can stop at any time; and if a doubt sounds like an
+accusing voice, stop there and pray (see the practice, above).
 
 **2. Two check-ins with your partner.** At the end of week one, tell your
 named partner how it's going. You are not grading each other; you are
@@ -206,8 +268,15 @@ is what the evening form changes.
   names. The same tally runs again at *Spiritual Styles* (Evening 10)
   for the Christmas choices.
 - **Frame doubt three times before the walk-throughs.** It is the gap between what
-  we say and what we trust, not a faith crisis. Push gently for the small,
-  personal doubt.
+  we say and what we trust, not a faith crisis: two opinions, an emotional
+  knot that ties up the energy we need for hearing and obeying (see the
+  practice, above). Push gently for the small, personal doubt.
+- **Leading it is listening (the Evening 8 debrief, 2 December).** Say
+  it to every guide, more than once: leading Any Doubts? is itself a
+  practice of hearing the Holy Spirit and obeying, in which questions to
+  ask and how to meet what shows up. The steps are the frame, not a
+  checklist. And the first thing a guide must recognize is the accusing
+  voice: the place to stop.
 - **What scripture means by doubt.** Mostly a divided heart, not a
   question. The one who doubts is "a double-minded man," literally
   two-souled (James 1:6–8); Peter on the water stood two ways (Matt.
@@ -223,7 +292,10 @@ is what the evening form changes.
   the parents ahead, to help them choose. Each brings a real doubt, not a raw one: honest,
   and fine for the teens to hear, with adult matters kept for adult
   conversation. Then the parents lead John through it, with his own real,
-  small doubt, using the one-page Guide Card (Materials, above).
+  small doubt, using the Guide Card (Materials, above). On the night they
+  led from it as a script, and it held. Rebuilt on 2 December with the
+  eight steps, it is now the card any guide uses, at Evening 12 and at
+  home.
   Pass-anytime holds, and "I don't notice any right now" is a
   complete answer.
 - **One teen holds the container; John carries the content.** The teen
@@ -235,7 +307,7 @@ is what the evening form changes.
   family formation, not only teen formation.
 - **The silent place is not a verdict.** If nothing comes, that is honest.
   Sharing is optional; say so twice. If the parents' pass takes its time,
-  do not squeeze it into the buffer; it moves to another evening.
+  do not squeeze it into the buffer; it moves to another evening. On 1 December it moved to Evening 9's dinner.
 - **Name the Christmas break plainly** in the send-off: six weeks, the
   longest yet, back on Tuesday 12 January; a second partner check-in at the
   end of week three, before Christmas; who to reach; and

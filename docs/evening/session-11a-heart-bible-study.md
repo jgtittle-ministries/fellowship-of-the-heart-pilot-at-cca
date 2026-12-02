@@ -60,7 +60,7 @@ Everything for this evening, current as of the last update. Download, open, prin
 
 | Time | Block | Lead |
 |---|---|---|
-| 6:00 | Dinner; the first table together since the break. Leading team's walk-through at the table's edge if needed. | Household |
+| 6:00 | Dinner; the first table together since the break. The home question, and the leading question to everyone who led or explained a practice since Evening 8, in its open wording ([the Handbook](handbook.md)). Near the end of the meal, at the table, the silent place, moved here from Evening 8: about twelve minutes, read from [the Silent Place Reading Card](materials/evening-08-reading-card.docx); sharing optional. Leading team's walk-through at the table's edge if needed. | Household; a reader for the silent place |
 | 7:00–7:08 | Welcome home and centering; blessing; the map (the last evening of *Connect with God*); container reminder. | Container holder |
 | 7:08–7:18 | The welcome-back round: one sentence each, *one thing from the break I want this room to know.* A parent starts; pass is a full answer. No reading of practices tonight: that is Spiritual Styles' work. | Container holder |
 | 7:18–7:25 | From my hearing to our hearing: PROAPT is how I hear; Heart Bible Study is how we hear together. Nehemiah 8:8 and Acts 13:2. The question that makes it work: *what did you hear that was the same, and what was different?* | Content presenter |
@@ -110,6 +110,13 @@ The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A2
   an honest answer, and the practice works over many evenings, not one.
 - **The Tell is the step most often skipped,** and the one that matters
   most. Hold it.
+- **The silent place, at dinner.** It moved here from Evening 8, where the
+  parents' pass took its time (the Evening 8 debrief, 2 December). It is
+  short, it fits the table, and it carries into the third movement: where
+  God seemed silent, the time you heard brought in, and Jesus invited in
+  with permission to do or say anything he wishes. A reader uses the
+  Reading Card and holds the silence. Sharing is optional; say so twice. If
+  nothing comes, that is honest.
 - **If someone heard a truth they don't yet trust,** name *Any Doubts?*
   as a practice to take home with it. Tonight there isn't time to run it
   in the room.

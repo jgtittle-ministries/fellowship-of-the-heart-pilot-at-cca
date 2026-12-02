@@ -76,6 +76,89 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.93 — December 2, 2026 — passing holds for leading too
+
+The Evening 8 debrief (2 December). Planning January's rotation, John
+said it plainly: it is always fine to pass, and that includes leading. The easiest pass is a swap: ask your partner to trade
+seats, content presenter for container holder.
+
+- **Handbook, "The two roles and the rotation":** the pass, the swap, and
+  passing the turn altogether, with no one asked why.
+- **Evening 12 page and the Evening 8 guide slide:** the same.
+
+## v2.92 — December 2, 2026 — the inventory made clear
+
+The Evening 8 debrief (2 December). The questions about the Personal
+Doubts Inventory showed the instructions were not yet read, and "5–10
+scriptures" could be read as five to ten doubts, too many for twenty
+minutes. The goal now comes first: two or three doubts that matter,
+the ones in the way of hearing and obeying. The list of scriptures is only
+the way in. "Take twenty minutes and see what shows up." A walk-through is
+offered, if one weighs heavily.
+
+- **Evening 8 take-home:** the inventory reworded; the optional
+  walk-through, one to one, with a parent there. Still one page.
+- **Evening 8 deck:** a new slide (170a) walks the inventory bullet by
+  bullet, with a question at each; the homework bullet and notes to
+  match; both take-home slides re-shot. Leader notes rebuilt.
+- **Evening 8 page and run sheet:** the same.
+
+## v2.91 — December 2, 2026 — the silent place at Evening 9's dinner
+
+The Evening 8 debrief (2 December). The parents' pass ran on 1 December,
+so the silent place did not, as the run sheet planned. It moves to the
+dinner at Evening 9, Tuesday 12 January: it is short, it fits the table,
+and it carries into the third movement.
+
+- **Evening 9 page and run sheet:** the dinner row and a note for the
+  leads.
+- **Silent Place Reading Card:** where it is now read.
+- **Evening 8 page, run sheet and deck notes:** what ran, and where the
+  silent place went.
+
+## v2.90 — December 2, 2026 — Any Doubts?, rebuilt from the full practice
+
+The Evening 8 debrief (2 December). The four steps alone were too thin to
+lead from. In the room, John brought back the full practice as he led it,
+and the questions that make a doubt visible: where is it in your body, how
+big is it, does it have a color, a sound, a weight? He said more than once
+what doubt is: being double-minded, limping between two opinions (1 Kings
+18:21), an emotional knot that ties up the energy for hearing and obeying.
+And he made the point that leading it is itself a practice: listening to
+the Holy Spirit and obeying, in which questions to ask and how to meet what
+shows up.
+
+- **Evening 8 page:** a new section, "Any Doubts? — the practice": what
+  doubt is; leading it is your practice too; the four words the room knows
+  (Name, Exaggerate, Sit, Re-read) with the eight steps of the full
+  practice under them ([IJH Volume 5, A29](https://intentionaljourneyoftheheart.org/reader.html#docs%2Fvolume-5-references%2Fa29-any-doubts-process.md));
+  the close; stop when you hear an accusing voice (Romans 8:1); the other
+  guard rails; if a guest asks.
+- **Guide Card:** rewritten for anyone who guides, still one page.
+- **Evening 8 deck:** two new slides, "Doubt — Limping Between Two
+  Opinions" (164a) and "For the Guide — Leading Is Your Practice Too"
+  (165a); "Four Words, Eight Steps" (165) and the modeled turn (167)
+  rewritten; notes to match. Leader notes rebuilt.
+- **Evening 8 run sheet:** the teaching block, and a standing note.
+- **Evening 12 page:** the teens lead the rebuilt practice; leading as
+  listening; the accusing voice as the place to stop; the planning lab
+  walks the Guide Card.
+
+## v2.89 — December 2, 2026 — the leading question, to everyone who led or explained
+
+The Evening 8 debrief (2 December). At the dinner, John put the leading
+question to all four who had led or explained a practice, not only
+Evening 7's two leads, and the wider group was right. He asked it as a
+yes or no; the handbook's open wording comes back, so the answer is what
+was learned: "What did leading this teach you that hearing it did not?"
+("explaining" where that fits). By the rule that a changed question starts
+over, the 1 December answers stand as a first, informal reading and are
+not compared with later ones.
+
+- **Handbook, "What is asked, when, and of whom":** the row now reads
+  everyone who led or explained a practice since the last evening.
+- **Evening 9 page:** asked at the dinner.
+
 ## v2.88 — December 1, 2026 — What Lasts, and at What Level
 
 John's word (1 December). The article keeps a short paragraph on lasting

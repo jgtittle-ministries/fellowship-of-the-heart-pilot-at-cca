@@ -161,6 +161,11 @@ With enough teens, the roles can be held by pairs or by individuals as the
 rotation allows. Teens step up as ready and willing — and they have been.
 The rotation is kept on the sign-up sheet, settled at the planning labs.
 
+**Passing holds for leading too.** It is always fine to pass, and that
+includes leading. The easiest pass is a swap: ask your partner to trade
+seats, content presenter for container holder. Anyone may also pass the
+turn altogether; someone else takes it, and no one is asked why.
+
 In practice the container holder is often the *busier* seat: keeping the
 clock **and** continuously reading the room against the four conditions —
 safe, present, clear, intentional — including noticing anyone triggered or
@@ -401,7 +406,7 @@ Every question and count has to earn its place. It is:
 | Every dinner | The parents (or, for a teen whose parent cannot take part, the check-in partner) | "Since the last evening, what did you notice at home? Anyone coming back to a practice on their own, or a reminder being used?" One follow-up if someone answers: "What was done or said?" |
 | Every dinner, from December | The same | "Since the last evening, did anyone explain or lead a practice for someone else?" |
 | Every evening, the Leader Feedback Round | The leaders, then the room | What went well, and what would you do differently? |
-| After each evening a teen leads | That teen lead | "What did leading this teach you that hearing it did not?" Asked the same way every time. |
+| After each evening | Everyone who led or explained a practice since the last one (from December) | "What did leading this teach you that hearing it did not?" ("explaining" where that fits). Asked the same way every time, in this open wording, so the answer is what was learned, not a yes. |
 | After each evening, the debrief | The adult and teen leads | What went well? What should we change? What did the room seem to be telling us? |
 | At the send-off before a long break | Everyone | Each person chooses one practice and writes it in the journal; the returning rule is said aloud, and who to reach is named. |
 | At the return round after a long break | Everyone | What held? And where it slipped, did you come back to it, all by yourself, because you wanted to? Did anyone remind you? |
