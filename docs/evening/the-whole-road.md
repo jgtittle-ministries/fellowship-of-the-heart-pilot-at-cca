@@ -172,7 +172,8 @@ Christmas one chosen practice a week.\
 itself. The testing from Evening 7 returns.
 
 **Evening 9 — [Heart Bible Study](session-11a-heart-bible-study.md)** · *Tuesday 12 January*\
-Welcome home after Christmas, six weeks apart, the longest break yet. This is PROAPT in its group form: the room hears God
+Welcome home after Christmas, six weeks apart, the longest break yet. At dinner, the return
+questions, as at Evening 8: which practice you chose, what held, and whether you came back to it on your own. This is PROAPT in its group form: the room hears God
 together in one passage (1 Samuel 3), and a teen leads the room's hearing.\
 *Goes home:* daily PROAPT, and in week two one Heart Bible Study at your
 own family table, a teen leading.\
@@ -185,8 +186,9 @@ the family's. Trust begins to be owned: teens lead the room and the table.
 The ways different people meet God (Christian Schwarz, *The 3 Colors of
 Your Spirituality*). The inventory is taken ahead; tonight we talk through
 our native styles, the styles we find hardest, and their dangers. It also
-does The Return's old work: what held over Christmas, what slipped, and
-one practice restarted (1 Corinthians 12:4–6).\
+finishes The Return's old work: the tally of what held over Christmas,
+taken at Evening 9's dinner, laid beside the styles, and one practice
+restarted (1 Corinthians 12:4–6).\
 *Goes home:* a practice in your native style daily, plus one small stretch,
 and the one practice restarted.\
 *Picks up:* Evening 9's passage, where Eli helps Samuel recognize a voice.

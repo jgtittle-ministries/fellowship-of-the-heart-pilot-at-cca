@@ -213,8 +213,9 @@ for each of weeks three to six (16 December to 12 January). Christmas and
 New Year will interrupt it; that is expected. If it slips, begin again the
 next day. No starting over, and no counting streaks.
 
-The preparation for *Spiritual Styles* (Evening 10, Tuesday 26 January)
-goes home with Evening 9's take-home, two weeks ahead rather than eight.
+Bring those notes to the dinner at Evening 9, Tuesday 12 January: the
+return questions are asked there, the same way as after Thanksgiving
+(John's word, 2 December).
 
 *A missed day is never a failure — it is an invitation to return.*
 
@@ -265,8 +266,8 @@ is what the evening form changes.
   three and four, and which they most wanted to keep, tell us which
   practices carry the "I really want to do this" pull. At the debrief,
   tally them quietly: a count for each practice, chosen and kept, with no
-  names. The same tally runs again at *Spiritual Styles* (Evening 10)
-  for the Christmas choices.
+  names. The same tally runs again at Evening 9's dinner (12 January)
+  for the Christmas choices, as the room was told on 1 December.
 - **Frame doubt three times before the walk-throughs.** It is the gap between what
   we say and what we trust, not a faith crisis: two opinions, an emotional
   knot that ties up the energy we need for hearing and obeying (see the
@@ -311,8 +312,10 @@ is what the evening form changes.
 - **Name the Christmas break plainly** in the send-off: six weeks, the
   longest yet, back on Tuesday 12 January; a second partner check-in at the
   end of week three, before Christmas; who to reach; and
-  that *Spiritual Styles* (Evening 10, 26 January) asks which practices were
-  chosen and how it went. Walk the list once, aloud; the choices are made
+  that the dinner at Evening 9 (12 January) asks which practices were
+  chosen and how it went. *(The materials as handed out on 1 December say
+  Spiritual Styles; John told the room it would be the same after the
+  break, and on 2 December the return moved to Evening 9's dinner.)* Walk the list once, aloud; the choices are made
   at home, freely.
 - **Holidays are hard in some houses.** Watch the return round and the
   one-word landings closely. Over the break, the named adult makes one

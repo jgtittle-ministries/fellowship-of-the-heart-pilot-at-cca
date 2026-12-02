@@ -76,6 +76,35 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.94 — December 2, 2026 — the return after Christmas, at Evening 9's dinner
+
+John's word, after the debrief: "I told them we would be doing the same
+thing after the Christmas break." At Evening 8 the return questions were
+asked at dinner and tallied quietly at the debrief. The room was told the
+same would happen after the break, so it does: at Evening 9's dinner, on
+12 January, not two weeks later at Spiritual Styles. That also keeps the
+gap at six weeks, not eight. Spiritual Styles keeps the restart, and lays
+the tally beside the styles. This reverses v2.78's placement of the return
+questions at Evening 10, and v2.85's preparation sentences are no longer
+needed: they would ask at home what the dinner has just asked.
+
+- **Evening 9 page:** "First, the return"; the dinner row; a new section,
+  "The return — how it runs", with the same four questions as Evening 8;
+  the welcome-back round no longer defers to Spiritual Styles; the quiet
+  tally at the debrief; "The choices are the read" for the leads.
+- **Evening 9 run sheet, deck and leader notes:** the same. The return
+  comes first at the table; if the meal runs long, the silent place moves
+  again rather than being squeezed.
+- **Evening 9 take-home:** the two journal sentences give way to the
+  Spiritual Styles inventory, taken online or "your results from before"
+  (John's light edit, the same day; the run sheet and deck notes match).
+- **Evening 10 page and The Whole Road:** Spiritual Styles finishes The
+  Return's work with the tally from Evening 9's dinner, and the restart.
+- **Evening 8 page:** the send-off and the leads' notes now point to
+  Evening 9's dinner. The materials as handed out on 1 December stay as
+  they were.
+- **Design Status:** C2 and C5 are read at Evening 9's dinner.
+
 ## v2.93 — December 2, 2026 — passing holds for leading too
 
 The Evening 8 debrief (2 December). Planning January's rotation, John

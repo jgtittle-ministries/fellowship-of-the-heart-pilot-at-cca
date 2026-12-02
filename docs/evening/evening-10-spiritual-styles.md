@@ -12,7 +12,7 @@ title: "Evening 10 — Spiritual Styles"
 
 **What it does.** The ways different people meet God, from Christian Schwarz's *The 3 Colors of Your Spirituality*. The inventory is taken online ahead: families may reuse their August results or take it again, and guests take it fresh. In the room we talk it through: our native styles, the styles we find hardest, and the dangers of each. Families lay their Tells and practices beside their styles, and parents name where their teen is strong and they are not.
 
-The evening also does The Return's old work. Evenings 8 and 9 already welcome the room back, so it asks the return questions here: which practice you chose over the break, what held, whether you came back to it on your own, and which you would keep. Then each person restarts one practice.
+The evening also finishes The Return's old work. The return questions are asked at Evening 9's dinner, the way Evening 8 asked them after Thanksgiving (John's word, 2 December 2026): which practice you chose over the break, what held, whether you came back to it on your own, and which you would keep. Tonight that tally, with no names, is laid beside the styles: which practices held, and in which ways of meeting God. Then each person restarts one practice.
 
 **Goes home.** A practice in your native style daily, plus one small stretch toward a style you find harder, and the one practice restarted.
 
@@ -22,7 +22,7 @@ The evening also does The Return's old work. Evenings 8 and 9 already welcome th
 
 - No style is an excuse, and none ranks above another.
 - Profiles are shared only by choice. The group's profile has no names.
-- The return questions are asked the way Evening 8 asked them: at dinner, around the table, and one word each in the circle. Slips are data, not a verdict.
+- Restarting a practice is not a verdict on the break. Slips are data, not a verdict.
 
 ---
 

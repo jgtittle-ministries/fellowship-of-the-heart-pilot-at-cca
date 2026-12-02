@@ -21,9 +21,13 @@ break yet; and it is the last evening of the second movement, *Connect
 with God*. Nothing in it is new. Its steps are PROAPT's steps (Evening 6),
 and its optional close is the short form of *Any Doubts?* (Evening 8). So
 the first night back asks only for practices the room already knows, put
-together into one. The full reading of what held over the break comes at
-the next evening, [Evening 10 — Spiritual Styles](evening-10-spiritual-styles.md).
-Tonight's opening simply welcomes everyone home.
+together into one.
+
+**First, the return.** At dinner, before anything new, we read the six
+weeks honestly, the way Evening 8 read the weeks over Thanksgiving:
+which practice you chose each week of the break, what held, and, when it
+slipped, whether you came back to it on your own, because you wanted to.
+In the circle, one sentence each simply welcomes everyone home.
 
 **Why this evening.** Two reasons. First, hearing together is how God has
 often spoken to His people: the gathered people listening as the Law was
@@ -35,7 +39,7 @@ movement turns outward to Mission, and a group that has learned to hear
 together is ready to ask what it is being sent to do.
 
 **Bring.** Your notebook or journal, your Bible, and your take-home from
-Evening 8.
+Evening 8, with your note of which practice you chose each week, and why.
 
 ---
 
@@ -60,9 +64,9 @@ Everything for this evening, current as of the last update. Download, open, prin
 
 | Time | Block | Lead |
 |---|---|---|
-| 6:00 | Dinner; the first table together since the break. The home question, and the leading question to everyone who led or explained a practice since Evening 8, in its open wording ([the Handbook](handbook.md)). Near the end of the meal, at the table, the silent place, moved here from Evening 8: about twelve minutes, read from [the Silent Place Reading Card](materials/evening-08-reading-card.docx); sharing optional. Leading team's walk-through at the table's edge if needed. | Household; a reader for the silent place |
+| 6:00 | Dinner; the first table together since the break. Over the meal, John asks the return questions around the table, as at Evening 8 (below); then the home question, and the leading question to everyone who led or explained a practice since Evening 8, in its open wording ([the Handbook](handbook.md)). Near the end of the meal, at the table, the silent place, moved here from Evening 8: about twelve minutes, read from [the Silent Place Reading Card](materials/evening-08-reading-card.docx); sharing optional. Leading team's walk-through at the table's edge if needed. | Household; a reader for the silent place |
 | 7:00–7:08 | Welcome home and centering; blessing; the map (the last evening of *Connect with God*); container reminder. | Container holder |
-| 7:08–7:18 | The welcome-back round: one sentence each, *one thing from the break I want this room to know.* A parent starts; pass is a full answer. No reading of practices tonight: that is Spiritual Styles' work. | Container holder |
+| 7:08–7:18 | The welcome-back round: one sentence each, *one thing from the break I want this room to know.* A parent starts; pass is a full answer. The practices were read at dinner; this round is for anything else from the break. | Container holder |
 | 7:18–7:25 | From my hearing to our hearing: PROAPT is how I hear; Heart Bible Study is how we hear together. Nehemiah 8:8 and Acts 13:2. The question that makes it work: *what did you hear that was the same, and what was different?* | Content presenter |
 | 7:25–7:30 | Pray: thanks, then bow. Psalm 95:1–2 and a one-word thanks round from the break, which answers December's question (what God continued while we were apart); Psalm 95:6–7 and heads bowed, kneeling for anyone who wants to; the Spirit invited; then *"Today, if you hear his voice"* (Psalm 95:7–8) opens the readings. | Content presenter |
 | 7:30–7:40 | Read: 1 Samuel 3:1–10, three slow readings, eyes closed except the reader's. Three readers: a teen, a parent, a teen. | Content presenter; three readers |
@@ -74,7 +78,34 @@ Everything for this evening, current as of the last update. Download, open, prin
 | 8:14–8:20 | Homework commissioning: the take-home walked, check-in partners named aloud (Hebrews 3:13: encourage one another daily, as long as it is called "today"). | Content presenter |
 | 8:20–8:24 | Leader Feedback Round, both leaders. | Both leaders |
 | 8:24–8:30 | Closing container; a brief word of what the Lord did in the room's hearing tonight; Aaronic blessing. | Container holder |
-| 8:30–9:00 | Fellowship; the room's feedback to the leaders; the five-question materials debrief; planning Spiritual Styles. | Everyone; John holds the debrief |
+| 8:30–9:00 | Fellowship; the room's feedback to the leaders; the five-question materials debrief, with the quiet tally of the practices chosen over the break (from the dinner answers); planning Spiritual Styles. | Everyone; John holds the debrief |
+
+## The return — how it runs
+
+*Added 2 December 2026 (John's word): at Evening 8 the room was told the
+return would be asked the same way after Christmas.*
+
+**At dinner.** Over the meal, John asks the return questions around the
+table, the same four as [at Evening 8](session-11-any-doubts.md#the-return-how-it-runs).
+Bring the note from the Evening 8 take-home: which practice you chose
+each week of the break, and why.
+
+1. **Which did you choose?** The practice for each of weeks three to six,
+   and in a few words, why.
+2. **What held?** Which made it through, and which slipped. Plain words.
+3. **Did you come back?** When it slipped, did you return to it on your
+   own, not because an evening was coming, but because you wanted to? And
+   did anyone remind you?
+4. **Which one would you keep?** The one you most wanted to keep doing.
+
+Then the home question and the leading question, as at every dinner, and
+the silent place near the end of the meal. The return comes first. If
+the table runs long, the silent place is not squeezed: it moves again.
+
+Nobody fixes anybody, and nobody compares. Slips are data, not a
+verdict, and six weeks across Christmas and New Year is the longest gap
+yet. If the break was hard in ways that have nothing to do with
+practices, that is a conversation with an adult, tonight or this week.
 
 **On the clock.** The protocol's own guide gives one passage sixty to
 ninety minutes. Tonight it has about fifty, so the passage is short and the
@@ -110,6 +141,13 @@ The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A2
   an honest answer, and the practice works over many evenings, not one.
 - **The Tell is the step most often skipped,** and the one that matters
   most. Hold it.
+- **The choices are the read.** Which practices people chose over the
+  break, and which they most wanted to keep, tell us which practices carry
+  the "I really want to do this" pull after six weeks on their own. At the
+  debrief, tally them quietly, the same count as Evening 8: for each
+  practice, how many chose it, how many held, how many came back on
+  their own, how many were reminded, how many would keep it. No names.
+  Spiritual Styles lays the tally beside the styles, two weeks later.
 - **The silent place, at dinner.** It moved here from Evening 8, where the
   parents' pass took its time (the Evening 8 debrief, 2 December). It is
   short, it fits the table, and it carries into the third movement: where
@@ -129,7 +167,8 @@ The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A2
 - **Week two:** one Heart Bible Study at your own table, a teen leading,
   on 1 Samuel 3:11–21 or a passage you choose. Three readings, the images,
   same and different, one sentence each.
-- **Before Spiritual Styles:** two sentences in your journal: *the practice I
-  kept over the break was ________*, and *the one I most want to keep is ________*.
+- **Before Spiritual Styles:** the inventory from *The 3 Colors of Your
+  Spirituality*, taken online, or your results from before. Guests take it
+  fresh.
 
 *Further up and further in.*
