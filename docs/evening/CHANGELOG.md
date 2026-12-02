@@ -100,6 +100,8 @@ needed: they would ask at home what the dinner has just asked.
   (John's light edit, the same day; the run sheet and deck notes match).
 - **Evening 10 page and The Whole Road:** Spiritual Styles finishes The
   Return's work with the tally from Evening 9's dinner, and the restart.
+  The page also corrects when the families took the inventory: last year,
+  not in August (John's correction).
 - **Evening 8 page:** the send-off and the leads' notes now point to
   Evening 9's dinner. The materials as handed out on 1 December stay as
   they were.

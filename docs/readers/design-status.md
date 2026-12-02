@@ -32,7 +32,7 @@ The conjectures are the article's, two of them shortened. The right-hand columns
 | **C4.** Leading others teaches what hearing alone does not. | One sign came unasked: the guests' choice of teen partners at Evening 7. At Evening 8 the leading question went to all four who had led or explained a practice, and all four said explaining it showed them the practice more deeply. It was asked as a yes or no, so it stands as a first, informal reading; the open question starts over from here. The first count of explaining a practice for someone else: three, twice for a guest and once at home. | The open question, at each dinner, to everyone who led or explained a practice; the answers read at the midpoint. |
 | **C5.** Returning to a practice on one's own after an interruption is a sign of internalization. | Early in the series, asked how they would tell whether internalization is working, the teens answered as if it were graded homework, itself a finding about where teenagers start; the return question grew from that. Its first trial was the Thanksgiving break, three weeks. Everyone chose the same two practices, the scripture practice and the garden, the two the room knew best, as easy and familiar. Both held through the break inside a shared morning family time, a week away from home included; the evening practices lapsed and came back now and then, unprompted. The honest limit: one family, and a gentle interruption. The harder test is a lapse under pressure. | The return round at Evening 9's dinner (12 January), after the six-week Christmas break. |
 | **C6.** Trust in each other and trust in God grow together. | The first trust observation, at the close of the first movement (Evening 5), found a mix of held and known, as a young room should be. | At the midpoint and at the end. |
-| **C7.** Feedback at three levels lets one structure fit different people and groups without becoming a program. | Of 98 substantive changes logged from the first debrief in September to 2 December, 56 came from the room (57%) and 42 from John's own review, most of those to evenings not yet walked. Not yet support (see the tally below). | At the end of the series, counted only on evenings already walked through. |
+| **C7.** Feedback at three levels lets one structure fit different people and groups without becoming a program. | Of 98 substantive changes logged from the first debrief in September to 2 December, 57 came from the room (58%) and 41 from John's own review, most of those to evenings not yet walked. Not yet support (see the tally below). | At the end of the series, counted only on evenings already walked through. |
 
 ## The change tally
 
@@ -53,12 +53,12 @@ Every change to the evenings is logged with its date and its reason in the [Even
 | 17–23 November, the parents' meeting | 10 | 2 |
 | 24 November–1 December, before Evening 8 | 0 | 4 |
 | 2 December, the Evening 8 debrief | 5 | 0 |
-| 2 December, after the debrief | 0 | 1 |
-| **Total** | **56** | **42** |
+| 2 December, after the debrief | 1 | 0 |
+| **Total** | **57** | **41** |
 
 Since 1 December each change is also read against the design's core, and by how far it reaches ([What Lasts, and at What Level](what-lasts.md)). Read that way, all ninety-eight show 96 that kept the core, one that changed it on purpose (the room may pass, as a person may) and one still unclear. Fifty-four reached the whole series and forty-four one evening; none was made for one pair or person.
 
-Most of John's forty-two went to evenings not yet walked, which no room can yet speak to. That is why the split is not yet support for C7: the test is read at the end of the series, on evenings already walked through. As the parents and teens take a growing part in choosing, shaping and sequencing what follows, the room's share is expected to grow.
+Most of John's forty-one went to evenings not yet walked, which no room can yet speak to. That is why the split is not yet support for C7: the test is read at the end of the series, on evenings already walked through. As the parents and teens take a growing part in choosing, shaping and sequencing what follows, the room's share is expected to grow.
 
 ## Decisions that shaped the design
 
