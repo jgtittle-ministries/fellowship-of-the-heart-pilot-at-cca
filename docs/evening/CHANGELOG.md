@@ -106,6 +106,9 @@ needed: they would ask at home what the dinner has just asked.
   Evening 9's dinner. The materials as handed out on 1 December stay as
   they were.
 - **Design Status:** C2 and C5 are read at Evening 9's dinner.
+- **Evening 19 page:** the IJH Council moved to 20 December, so the
+  Seeing Round is tried there first (5 December; a date, not a design
+  change).
 
 ## v2.93 — December 2, 2026 — passing holds for leading too
 

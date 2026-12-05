@@ -24,7 +24,7 @@ About fifteen minutes. Some growth is visible only to others who have watched ov
 - **No one chooses whom to affirm,** so no one is left out.
 - **Received, not answered.** "Thank you" is the whole response.
 
-It is tried first with the IJH Council on 6 December 2026, and what the Council learns shapes it here. Sending and Blessing (Evening 22) can echo its sentences.
+It is tried first with the IJH Council on 20 December 2026, and what the Council learns shapes it here. Sending and Blessing (Evening 22) can echo its sentences.
 
 ---
 
