@@ -84,7 +84,7 @@ A few of the decisions in the log, chosen because they changed how the evenings 
 
 ## Snapshots
 
-- **As the article was submitted:** release evening-v2.94, 6 December 2026; its DOI is added here once it is assigned
+- **As the article was submitted:** [doi.org/10.5281/zenodo.24901495](https://doi.org/10.5281/zenodo.24901495), release evening-v2.94, 6 December 2026
 - **As the article was published:** to be added if it is accepted
 - **Every release:** [doi.org/10.5281/zenodo.23269988](https://doi.org/10.5281/zenodo.23269988)
 

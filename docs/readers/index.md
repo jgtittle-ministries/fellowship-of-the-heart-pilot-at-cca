@@ -14,7 +14,7 @@ Everything here is at the level of the room. No page names a participant, and no
 
 | | |
 |---|---|
-| **As submitted** | Release evening-v2.94, 6 December 2026. Its DOI is added here once it is assigned. |
+| **As submitted** | [doi.org/10.5281/zenodo.24901495](https://doi.org/10.5281/zenodo.24901495), release evening-v2.94, 6 December 2026 |
 | **As published** | To be added if the article is accepted |
 | **Every release** | [doi.org/10.5281/zenodo.23269988](https://doi.org/10.5281/zenodo.23269988), which always resolves to the latest |
 
