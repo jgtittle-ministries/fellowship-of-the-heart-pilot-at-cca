@@ -822,7 +822,6 @@ For knot release work that is non-clinical but more intensive than standing-pair
 | --- | --- | --- |
 | Local TPM-trained practitioner | [fill in: name + contact] | Memory-healing prayer; lie-at-the-root work; targeted knot release. |
 | Local Inner Healing or RTF practitioner | [fill in: name + contact] | Restoring the Foundations; Leanne Payne-style inner healing. |
-| Local Sozo or equivalent ministry | [fill in: name + contact] | Bethel-tradition inner-healing prayer. |
 
 **Category 3 — Clinical mental health**
 
@@ -1130,7 +1129,7 @@ For participants whose Wk 3 knot work or Wk 5 confession indicates a specific ne
 | **Name** | **Modality / training** | **Contact** | **Limitations / how to introduce** |
 | --- | --- | --- | --- |
 |  | TPM-trained |  |  |
-|  | GRH / Sozo-trained |  |  |
+|  | GRH-trained |  |  |
 |  | Restoring the Foundations |  |  |
 |  | Other inner-healing modality |  |  |
 
