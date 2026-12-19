@@ -76,6 +76,13 @@ the ripple pass:
   also closes the two open flags: number phone-verified and the after-hours
   protocol confirmed (launch checklist and host profile updated).
 
+## v2.95 — December 19, 2026 — Evening 9's take-home says where the test is
+
+*The 3 Colors of Your Spirituality* test has moved and is now called the
+Passion Test. The sheet and the page give the address, say it asks for a
+free account, and say a parent sets one up for anyone under 18. No one needs
+it to come to Spiritual Styles (John's word, 19 December).
+
 ## v2.94 — December 2, 2026 — the return after Christmas, at Evening 9's dinner
 
 John's word, after the debrief: "I told them we would be doing the same

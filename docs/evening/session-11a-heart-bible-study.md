@@ -114,7 +114,7 @@ shortens first; the Tell is never skipped.
 
 ## Heart Bible Study — what each step is for
 
-The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A28 — Heart Bible Study with PROAPT](https://jgtittle-ministries.github.io/Intentional-Journey-of-the-Heart/reader.html#docs%2Fvolume-5-references%2Fa28-heart-bible-study-with-proapt.md).
+The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A28 — Heart Bible Study with PROAPT](https://intentionaljourneyoftheheart.org/reader.html#docs%2Fvolume-5-references%2Fa28-heart-bible-study-with-proapt.md).
 
 | Step | What the room does | Why it matters |
 |---|---|---|
@@ -169,6 +169,10 @@ The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A2
   same and different, one sentence each.
 - **Before Spiritual Styles:** the inventory from *The 3 Colors of Your
   Spirituality*, taken online, or your results from before. Guests take it
-  fresh.
+  fresh. The test has moved and is now called the Passion Test:
+  [ncd.life/en/character/passion](https://ncd.life/en/character/passion).
+  It asks for a free account, so a parent sets one up for anyone under 18.
+  If you can't take it, come anyway; a card at Spiritual Styles gives you
+  another way in.
 
 *Further up and further in.*
